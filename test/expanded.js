@@ -1,0 +1,8 @@
+'use strict';const assert=require('node:assert/strict');const fs=require('node:fs');const {Game,ROSTER,DT}=require('../game');const {MOVES}=require('../fighters');const art=require('../art-manifest.json');let count=0;
+function setup(c){const g=new Game(),p=g.add('a','A',c),q=g.add('b','B','joe');g.start('duel');g.phase='fight';g.left=150;p.x=450;q.x=515;p.y=q.y=550;p.vx=q.vx=p.vy=q.vy=0;p.ground=q.ground=true;p.invul=q.invul=0;p.face=1;q.face=-1;p.hp=ROSTER[c].hp-30;p.ult=100;return {g,p,q};}
+for(const c of Object.keys(ROSTER)){assert(art[c]);for(const list of Object.values(art[c].frames))for(const file of list)assert(fs.existsSync('public/assets/'+file));for(const a of ['a','q','e','r']){const {g,p,q}=setup(c);let fired=0;const old=g.applyMove;g.applyMove=function(...args){fired++;return old.apply(this,args);};assert(g.act(p,a),c+' '+a);for(let i=0;i<Math.ceil((MOVES[c][a].pose+2)*60);i++){g.tick(DT);for(const t of g.players.values())assert(Number.isFinite(t.hp+t.x+t.y));}assert.equal(fired,MOVES[c][a].ops.length,c+' '+a+' all actions');count++;}}
+{const {g,p,q}=setup('bluebear');const hp=p.hp;g.act(p,'q');for(let i=0;i<80;i++)g.tick();assert(p.hp>hp);}
+{const {g,p,q}=setup('rally');g.act(p,'e');q.face=-1;g.shot(q,15,400,'ball');let reflected=false;for(let i=0;i<15;i++){g.tick();reflected||=g.shots.some(x=>x.owner===p.id);}assert(reflected);}
+{const {g,p,q}=setup('stepswitch');g.act(p,'e');assert(p.offbeat>0);}
+{const {g,p,q}=setup('sumo');q.y=460;q.ground=false;const hp=q.hp;g.applyMove(p,{type:'hit',d:20,r:200,k:200,groundOnly:true,height:130,all:true},1);assert.equal(q.hp,hp);}
+console.log(`${count} independent action tests; healing, reflection, offbeat, grounded-only damage and local assets passed.`);

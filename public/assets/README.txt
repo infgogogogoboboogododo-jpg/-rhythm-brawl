@@ -1,0 +1,1 @@
+Local original sprite frames cropped or assembled from the user-supplied archive. No remote asset fetch needed. See art-manifest.json for source and mode. Portrait art uses fan-made motion rather than original animation.

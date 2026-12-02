@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict');const {Game,ROSTER,DT}=require('../game');
+for(const c of Object.keys(ROSTER)){const g=new Game(),p=g.add('a','A',c),q=g.add('b','B','joe');assert(g.start('duel'));for(let i=0;i<190;i++)g.tick();p.x=450;q.x=510;p.y=q.y=550;p.invul=q.invul=0;p.face=1;p.ult=100;for(const a of ['a','q','e','r']){p.cd[a]=0;p.stun=0;g.act(p,a);for(let i=0;i<40;i++)g.tick();}assert(Number.isFinite(p.hp));}
+for(let r=0;r<9;r++){const g=new Game();for(let i=0;i<8;i++)g.add('b'+i,'CPU '+i,Object.keys(ROSTER)[i],true);g.seq=r;assert(g.start(r%2?'team':'ffa'));for(let n=0;n<60*165;n++){g.tick(DT);for(const p of g.players.values())assert(Number.isFinite(p.x+p.y+p.hp));}assert(['result','lobby'].includes(g.phase));}
+console.log(Object.keys(ROSTER).length+' character move smoke tests and 9 full bot rounds passed.');
