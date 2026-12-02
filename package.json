@@ -1,0 +1,12 @@
+{
+  "name": "rhythm-brawl",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/sim.js && node test/expanded.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

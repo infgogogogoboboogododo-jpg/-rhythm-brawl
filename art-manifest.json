@@ -1,0 +1,396 @@
+{
+  "joe": {
+    "source": "Game Boy Advance - Rhythm Tengoku - Rhythm Games - Karate Man.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "joe_idle_0.png",
+        "joe_idle_1.png"
+      ],
+      "attack": [
+        "joe_attack_0.png",
+        "joe_attack_1.png",
+        "joe_attack_2.png"
+      ],
+      "q": [
+        "joe_q_0.png",
+        "joe_q_1.png",
+        "joe_q_2.png"
+      ],
+      "r": [
+        "joe_r_0.png",
+        "joe_r_1.png",
+        "joe_r_2.png"
+      ]
+    }
+  },
+  "dancer": {
+    "source": "Game Boy Advance - Rhythm Tengoku - Rhythm Games - Space Dance.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "dancer_idle_0.png",
+        "dancer_idle_1.png",
+        "dancer_idle_2.png"
+      ],
+      "attack": [
+        "dancer_attack_0.png",
+        "dancer_attack_1.png"
+      ],
+      "q": [
+        "dancer_q_0.png",
+        "dancer_q_1.png"
+      ],
+      "e": [
+        "dancer_e_0.png",
+        "dancer_e_1.png"
+      ],
+      "r": [
+        "dancer_r_0.png",
+        "dancer_r_1.png",
+        "dancer_r_2.png"
+      ]
+    }
+  },
+  "chorus": {
+    "source": "DS _ DSi - Rhythm Heaven - Rhythm Games - Glee Club (2).png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "chorus_idle_0.png",
+        "chorus_idle_1.png",
+        "chorus_idle_2.png"
+      ],
+      "attack": [
+        "chorus_attack_0.png",
+        "chorus_attack_1.png",
+        "chorus_attack_2.png"
+      ],
+      "e": [
+        "chorus_e_0.png",
+        "chorus_e_1.png"
+      ],
+      "r": [
+        "chorus_r_0.png",
+        "chorus_r_1.png",
+        "chorus_r_2.png"
+      ]
+    }
+  },
+  "samurai": {
+    "source": "Game Boy Advance - Rhythm Tengoku - Rhythm Games - Samurai Slice _ Iai Giri.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "samurai_idle_0.png",
+        "samurai_idle_1.png"
+      ],
+      "attack": [
+        "samurai_attack_0.png",
+        "samurai_attack_1.png",
+        "samurai_attack_2.png"
+      ],
+      "e": [
+        "samurai_e_0.png",
+        "samurai_e_1.png"
+      ],
+      "r": [
+        "samurai_r_0.png",
+        "samurai_r_1.png",
+        "samurai_r_2.png"
+      ]
+    }
+  },
+  "ghost": {
+    "source": "Game Boy Advance - Rhythm Tengoku - Rhythm Games - Sneaky Spirits.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "ghost_idle_0.png"
+      ],
+      "attack": [
+        "ghost_attack_0.png",
+        "ghost_attack_1.png"
+      ],
+      "r": [
+        "ghost_r_0.png",
+        "ghost_r_1.png"
+      ]
+    }
+  },
+  "rally": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 1,3",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "rally_idle_0.png"
+      ]
+    }
+  },
+  "dj": {
+    "source": "DS _ DSi - Rhythm Heaven - Rhythm Games - DJ School.png / assembled original head, body, deck",
+    "mode": "assembled",
+    "frames": {
+      "idle": [
+        "dj_idle_0.png"
+      ],
+      "attack": [
+        "dj_attack_0.png",
+        "dj_attack_1.png"
+      ]
+    }
+  },
+  "wrestler": {
+    "source": "Wii - Rhythm Heaven Fever - Rhythm Games - Ringside.zip / Ringside 1P/SOME01_e0f17f80_5.png",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "wrestler_idle_0.png"
+      ]
+    }
+  },
+  "dog": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 4,7",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "dog_idle_0.png"
+      ]
+    }
+  },
+  "stepswitch": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 4,4",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "stepswitch_idle_0.png"
+      ]
+    }
+  },
+  "spacekicker": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 5,6",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "spacekicker_idle_0.png"
+      ]
+    }
+  },
+  "spacebatter": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 1,11",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "spacebatter_idle_0.png"
+      ]
+    }
+  },
+  "muscle": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 0,6",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "muscle_idle_0.png"
+      ]
+    }
+  },
+  "golfer": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 1,13",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "golfer_idle_0.png"
+      ]
+    }
+  },
+  "fork": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 6,3",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "fork_idle_0.png"
+      ]
+    }
+  },
+  "airrally": {
+    "source": "Wii - Rhythm Heaven Fever - Rhythm Games - Air Rally.zip / airplane source texture",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "airrally_idle_0.png"
+      ]
+    }
+  },
+  "bluebear": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 4,5",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "bluebear_idle_0.png"
+      ]
+    }
+  },
+  "woodcutter": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 1,12",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "woodcutter_idle_0.png"
+      ]
+    }
+  },
+  "sumo": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 1,14",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "sumo_idle_0.png"
+      ]
+    }
+  },
+  "mako": {
+    "source": "3DS - Rhythm Heaven Megamix - Rhythm Games (Pieces) - Pajama Party.zip / Pajama Party/pillow_obj_rot.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "mako_idle_0.png"
+      ],
+      "attack": [
+        "mako_attack_0.png",
+        "mako_attack_1.png",
+        "mako_attack_2.png"
+      ],
+      "e": [
+        "mako_e_0.png",
+        "mako_e_1.png"
+      ]
+    }
+  },
+  "soccer": {
+    "source": "Nintendo Switch - Rhythm Heaven Groove - Rhythm Games - Soccer Dreams.zip / Soccer Dreams/type_01 - Soccer Dreams 2/main.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "soccer_idle_0.png"
+      ],
+      "walk": [
+        "soccer_walk_0.png",
+        "soccer_walk_1.png",
+        "soccer_walk_2.png"
+      ],
+      "attack": [
+        "soccer_attack_0.png",
+        "soccer_attack_1.png"
+      ],
+      "q": [
+        "soccer_q_0.png",
+        "soccer_q_1.png"
+      ],
+      "r": [
+        "soccer_r_0.png"
+      ]
+    }
+  },
+  "slasher": {
+    "source": "Nintendo Switch - Rhythm Heaven Groove - Rhythm Games - Spirit Slasher.zip / Spirit Slasher/main.tex.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "slasher_idle_0.png"
+      ],
+      "attack": [
+        "slasher_attack_0.png",
+        "slasher_attack_1.png"
+      ],
+      "e": [
+        "slasher_e_0.png"
+      ],
+      "r": [
+        "slasher_r_0.png",
+        "slasher_r_1.png",
+        "slasher_r_2.png"
+      ]
+    }
+  },
+  "dazzle": {
+    "source": "3DS - Rhythm Heaven Megamix - Miscellaneous - Minigame Portraits.png / cell 3,9",
+    "mode": "portrait",
+    "frames": {
+      "idle": [
+        "dazzle_idle_0.png"
+      ]
+    }
+  },
+  "wizard": {
+    "source": "Game Boy Advance - Rhythm Tengoku - Rhythm Games - Maho Tsukai _ Wizard's Waltz.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "wizard_idle_0.png",
+        "wizard_idle_1.png"
+      ],
+      "attack": [
+        "wizard_attack_0.png",
+        "wizard_attack_1.png"
+      ]
+    }
+  },
+  "moai": {
+    "source": "DS _ DSi - Rhythm Heaven - Rhythm Games - Moai Doo-Wop 1 & 2.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "moai_idle_0.png"
+      ],
+      "attack": [
+        "moai_attack_0.png",
+        "moai_attack_1.png"
+      ]
+    }
+  },
+  "bluebird": {
+    "source": "DS _ DSi - Rhythm Heaven - Rhythm Games - Blue Birds.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "bluebird_idle_0.png",
+        "bluebird_idle_1.png"
+      ],
+      "attack": [
+        "bluebird_attack_0.png",
+        "bluebird_attack_1.png",
+        "bluebird_attack_2.png"
+      ],
+      "e": [
+        "bluebird_e_0.png",
+        "bluebird_e_1.png"
+      ],
+      "r": [
+        "bluebird_r_0.png",
+        "bluebird_r_1.png"
+      ]
+    }
+  },
+  "discdog": {
+    "source": "Nintendo Switch - Rhythm Heaven Groove - Rhythm Games - Disc Dog _ Disc Dog 2.zip / Disc Dog/Disc Dog/main.tex.png",
+    "mode": "frames",
+    "frames": {
+      "idle": [
+        "discdog_idle_0.png",
+        "discdog_idle_1.png"
+      ],
+      "attack": [
+        "discdog_attack_0.png",
+        "discdog_attack_1.png"
+      ],
+      "q": [
+        "discdog_q_0.png",
+        "discdog_q_1.png"
+      ],
+      "e": [
+        "discdog_e_0.png",
+        "discdog_e_1.png"
+      ]
+    }
+  }
+}
